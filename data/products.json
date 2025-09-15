@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "name": "Ethiopian Yirgacheffe",
+    "price": 24.99,
+    "image": "https://images.unsplash.com/photo-1509042239860-f550ce710b93",
+    "description": "Bright and floral with notes of lemon and tea",
+    "category": "Single Origin",
+    "roastLevel": "Light"
+  },
+  {
+    "id": 2,
+    "name": "Colombian Supremo",
+    "price": 22.99,
+    "image": "https://images.unsplash.com/photo-1511920170033-f8396924c348",
+    "description": "Rich and balanced with chocolate undertones",
+    "category": "Single Origin",
+    "roastLevel": "Medium"
+  },
+  {
+    "id": 3,
+    "name": "House Blend",
+    "price": 19.99,
+    "image": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?ixlib=rb-4.0.3",
+    "description": "Our signature blend with caramel sweetness",
+    "category": "Blend",
+    "roastLevel": "Medium"
+  },
+  {
+    "id": 4,
+    "name": "French Roast",
+    "price": 21.99,
+    "image": "https://images.unsplash.com/photo-1523942839745-7848d4f1a3d1",
+    "description": "Bold and smoky with intense flavor",
+    "category": "Blend",
+    "roastLevel": "Dark"
+  },
+  {
+    "id": 5,
+    "name": "Guatemala Antigua",
+    "price": 26.99,
+    "image": "https://images.unsplash.com/photo-1509042239860-f550ce710b93",
+    "description": "Full-bodied with spicy and smoky notes",
+    "category": "Single Origin",
+    "roastLevel": "Medium-Dark"
+  },
+  {
+    "id": 6,
+    "name": "Decaf Colombian",
+    "price": 23.99,
+    "image": "https://images.unsplash.com/photo-1510626176961-4b57d4fbad03",
+    "description": "All the flavor without the caffeine",
+    "category": "Decaf",
+    "roastLevel": "Medium"
+  }
+]
